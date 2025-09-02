@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "signalR-Frontend.Server\\signalR-Frontend.Server.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "signalr-frontend.client\\signalr-frontend.client.esproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

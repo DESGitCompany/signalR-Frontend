@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:57493",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "C:\\Users\\Syed\\Desktop\\Digesting SignalR\\ASP-FE1\\signalR-Frontend\\signalR-Frontend.Server\\..\\signalr-frontend.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}
